@@ -77,7 +77,7 @@ export const COURSES: CourseItem[] = [
     }
   },
   {
-    id: 'maths',
+    id: 'gamat101',
     code: 'GAMAT101',
     title: 'Mathematics for Information Science – I',
     semester: 'S1',
@@ -86,7 +86,7 @@ export const COURSES: CourseItem[] = [
     category: 'Mathematics & Foundations',
     status: 'live',
     description: 'Master Differential Calculus, Multivariable Systems, Gradients, and Linear Programming through interactive KaTeX notes, automatic f(x) → f\'(x) graphing, graphical LPP solvers, and curated KTU university question papers.',
-    route: '/courses/maths/',
+    route: '/courses/gamat101/',
     accentColor: '#d97706',
     tags: ['Calculus', 'Multivariable', 'Graph & LPP Lab', 'KaTeX Notes', 'PYQ Papers'],
     metrics: {

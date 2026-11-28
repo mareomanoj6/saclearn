@@ -54,8 +54,8 @@
       "permanent": false
     },
     {
-      "source": "/courses/maths",
-      "destination": "/courses/maths/",
+      "source": "/courses/gamat101",
+      "destination": "/courses/gamat101/",
       "permanent": false
     },
     {
@@ -79,8 +79,8 @@
       "permanent": false
     },
     {
-      "source": "/course/maths",
-      "destination": "/courses/maths/",
+      "source": "/course/gamat101",
+      "destination": "/courses/gamat101/",
       "permanent": false
     },
     {
@@ -215,43 +215,43 @@
       "destination": "https://saclearn-daa.vercel.app/$1"
     },
     {
-      "source": "/courses/maths/assets/:path*",
+      "source": "/courses/gamat101/assets/:path*",
       "destination": "https://saclearn-gamat101.vercel.app/assets/:path*"
     },
     {
-      "source": "/courses/maths/:file(.*\\.(?:png|svg|ico|jpg|jpeg|webp|json|wasm|css|js|woff|woff2|ttf))",
+      "source": "/courses/gamat101/:file(.*\\.(?:png|svg|ico|jpg|jpeg|webp|json|wasm|css|js|woff|woff2|ttf))",
       "destination": "https://saclearn-gamat101.vercel.app/:file"
     },
     {
-      "source": "/courses/maths/",
+      "source": "/courses/gamat101/",
       "destination": "https://saclearn-gamat101.vercel.app/"
     },
     {
-      "source": "/courses/maths",
+      "source": "/courses/gamat101",
       "destination": "https://saclearn-gamat101.vercel.app/"
     },
     {
-      "source": "/courses/maths/(.*)",
+      "source": "/courses/gamat101/(.*)",
       "destination": "https://saclearn-gamat101.vercel.app/$1"
     },
     {
-      "source": "/course/maths/assets/:path*",
+      "source": "/course/gamat101/assets/:path*",
       "destination": "https://saclearn-gamat101.vercel.app/assets/:path*"
     },
     {
-      "source": "/course/maths/:file(.*\\.(?:png|svg|ico|jpg|jpeg|webp|json|wasm|css|js|woff|woff2|ttf))",
+      "source": "/course/gamat101/:file(.*\\.(?:png|svg|ico|jpg|jpeg|webp|json|wasm|css|js|woff|woff2|ttf))",
       "destination": "https://saclearn-gamat101.vercel.app/:file"
     },
     {
-      "source": "/course/maths/",
+      "source": "/course/gamat101/",
       "destination": "https://saclearn-gamat101.vercel.app/"
     },
     {
-      "source": "/course/maths",
+      "source": "/course/gamat101",
       "destination": "https://saclearn-gamat101.vercel.app/"
     },
     {
-      "source": "/course/maths/(.*)",
+      "source": "/course/gamat101/(.*)",
       "destination": "https://saclearn-gamat101.vercel.app/$1"
     },
     {

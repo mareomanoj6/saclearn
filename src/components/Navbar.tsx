@@ -157,7 +157,7 @@ export function Navbar({ section }: { section: string }) {
                     </a>
 
                     <a
-                      href="/courses/maths/"
+                      href="/courses/gamat101/"
                       onClick={() => setCoursesOpen(false)}
                       className="group flex items-start gap-3 p-3 rounded-xl border border-transparent hover:border-line hover:bg-elevated transition-all"
                     >
@@ -226,7 +226,7 @@ export function Navbar({ section }: { section: string }) {
             <a href="/courses/daa/" className="btn h-9 px-3 text-xs font-medium">
               Launch DAA
             </a>
-            <a href="/courses/maths/" className="btn h-9 px-3 text-xs font-medium">
+            <a href="/courses/gamat101/" className="btn h-9 px-3 text-xs font-medium">
               Launch Maths
             </a>
             <a href="/courses/oop/" className="btn h-9 px-3 text-xs font-medium">
@@ -301,7 +301,7 @@ export function Navbar({ section }: { section: string }) {
               </a>
 
               <a
-                href="/courses/maths/"
+                href="/courses/gamat101/"
                 onClick={() => setOpen(false)}
                 className="flex items-center justify-between p-3 rounded-xl border border-line bg-elevated text-sm font-medium"
               >
