@@ -77,6 +77,25 @@ export const COURSES: CourseItem[] = [
     }
   },
   {
+    id: 'maths',
+    code: 'GAMAT101',
+    title: 'Mathematics for Information Science – I',
+    semester: 'S1',
+    scheme: 'KTU 2024 Scheme',
+    credits: 3,
+    category: 'Mathematics & Foundations',
+    status: 'live',
+    description: 'Master Differential Calculus, Multivariable Systems, Gradients, and Linear Programming through interactive KaTeX notes, automatic f(x) → f\'(x) graphing, graphical LPP solvers, and curated KTU university question papers.',
+    route: '/courses/maths/',
+    accentColor: '#d97706',
+    tags: ['Calculus', 'Multivariable', 'Graph & LPP Lab', 'KaTeX Notes', 'PYQ Papers'],
+    metrics: {
+      modules: 4,
+      topics: 49,
+      visualizers: 6
+    }
+  },
+  {
     id: 'oop',
     code: 'PBCST304 & PBEOT404',
     title: 'Object-Oriented Programming (Java)',
@@ -84,10 +103,10 @@ export const COURSES: CourseItem[] = [
     scheme: 'KTU 2024 Scheme',
     credits: 4,
     category: 'Computer Science & Engineering',
-    status: 'planned',
-    description: 'Heap and stack memory visualizations, polymorphism diagnostics, multithreading lifecycle monitors, and JVM execution traces.',
-    route: '#',
+    status: 'live',
+    description: 'Interactive OOP notes, animations, slides, flashcards, quizzes, and an in-browser Java compiler covering classes, inheritance, polymorphism, exception handling, and multithreading.',
+    route: '/courses/oop/',
     accentColor: '#dc2626',
-    tags: ['Java', 'OOP Patterns', 'JVM Internals', 'Concurrency']
+    tags: ['Java', 'In-Browser Compiler', 'OOP Animations', 'Flashcards & Quizzes']
   }
 ]

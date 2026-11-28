@@ -54,6 +54,16 @@
       "permanent": false
     },
     {
+      "source": "/courses/maths",
+      "destination": "/courses/maths/",
+      "permanent": false
+    },
+    {
+      "source": "/courses/oop",
+      "destination": "/courses/oop/",
+      "permanent": false
+    },
+    {
       "source": "/course/daa",
       "destination": "/courses/daa/",
       "permanent": false
@@ -66,6 +76,16 @@
     {
       "source": "/course/dsa",
       "destination": "/courses/dsa/",
+      "permanent": false
+    },
+    {
+      "source": "/course/maths",
+      "destination": "/courses/maths/",
+      "permanent": false
+    },
+    {
+      "source": "/course/oop",
+      "destination": "/courses/oop/",
       "permanent": false
     }
   ],
@@ -193,6 +213,86 @@
     {
       "source": "/course/daa/(.*)",
       "destination": "https://saclearn-daa.vercel.app/$1"
+    },
+    {
+      "source": "/courses/maths/assets/:path*",
+      "destination": "https://saclearn-gamat101.vercel.app/assets/:path*"
+    },
+    {
+      "source": "/courses/maths/:file(.*\\.(?:png|svg|ico|jpg|jpeg|webp|json|wasm|css|js|woff|woff2|ttf))",
+      "destination": "https://saclearn-gamat101.vercel.app/:file"
+    },
+    {
+      "source": "/courses/maths/",
+      "destination": "https://saclearn-gamat101.vercel.app/"
+    },
+    {
+      "source": "/courses/maths",
+      "destination": "https://saclearn-gamat101.vercel.app/"
+    },
+    {
+      "source": "/courses/maths/(.*)",
+      "destination": "https://saclearn-gamat101.vercel.app/$1"
+    },
+    {
+      "source": "/course/maths/assets/:path*",
+      "destination": "https://saclearn-gamat101.vercel.app/assets/:path*"
+    },
+    {
+      "source": "/course/maths/:file(.*\\.(?:png|svg|ico|jpg|jpeg|webp|json|wasm|css|js|woff|woff2|ttf))",
+      "destination": "https://saclearn-gamat101.vercel.app/:file"
+    },
+    {
+      "source": "/course/maths/",
+      "destination": "https://saclearn-gamat101.vercel.app/"
+    },
+    {
+      "source": "/course/maths",
+      "destination": "https://saclearn-gamat101.vercel.app/"
+    },
+    {
+      "source": "/course/maths/(.*)",
+      "destination": "https://saclearn-gamat101.vercel.app/$1"
+    },
+    {
+      "source": "/courses/oop/assets/:path*",
+      "destination": "https://oopinjava.vercel.app/assets/:path*"
+    },
+    {
+      "source": "/courses/oop/:file(.*\\.(?:png|svg|ico|jpg|jpeg|webp|json|wasm|css|js|woff|woff2|ttf))",
+      "destination": "https://oopinjava.vercel.app/:file"
+    },
+    {
+      "source": "/courses/oop/",
+      "destination": "https://oopinjava.vercel.app/"
+    },
+    {
+      "source": "/courses/oop",
+      "destination": "https://oopinjava.vercel.app/"
+    },
+    {
+      "source": "/courses/oop/(.*)",
+      "destination": "https://oopinjava.vercel.app/$1"
+    },
+    {
+      "source": "/course/oop/assets/:path*",
+      "destination": "https://oopinjava.vercel.app/assets/:path*"
+    },
+    {
+      "source": "/course/oop/:file(.*\\.(?:png|svg|ico|jpg|jpeg|webp|json|wasm|css|js|woff|woff2|ttf))",
+      "destination": "https://oopinjava.vercel.app/:file"
+    },
+    {
+      "source": "/course/oop/",
+      "destination": "https://oopinjava.vercel.app/"
+    },
+    {
+      "source": "/course/oop",
+      "destination": "https://oopinjava.vercel.app/"
+    },
+    {
+      "source": "/course/oop/(.*)",
+      "destination": "https://oopinjava.vercel.app/$1"
     },
     {
       "source": "/(.*)",

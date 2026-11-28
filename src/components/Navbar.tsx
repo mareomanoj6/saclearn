@@ -11,7 +11,7 @@ import {
   Terminal,
   Cpu,
   Workflow,
-  Clock,
+  Sigma,
   Code2
 } from 'lucide-react'
 import { href } from '../lib/router'
@@ -155,25 +155,54 @@ export function Navbar({ section }: { section: string }) {
                         </div>
                       </div>
                     </a>
-                  </div>
 
-                  <div className="pt-2 mt-2 border-t border-line/70">
-                    <div className="px-3 py-1 text-[11px] font-semibold tracking-wider uppercase text-subtle">
-                      Upcoming in Pipeline
-                    </div>
-                    <div className="flex items-center justify-between px-3 py-2 text-xs text-muted">
-                      <div className="flex items-center gap-2">
-                        <Code2 size={15} className="text-subtle shrink-0" />
-                        <div>
-                          <div className="text-fg font-medium">Object-Oriented Programming (Java)</div>
-                          <div className="text-[11px] text-subtle">PBCST304 & PBEOT404 · Scheduled</div>
+                    <a
+                      href="/courses/maths/"
+                      onClick={() => setCoursesOpen(false)}
+                      className="group flex items-start gap-3 p-3 rounded-xl border border-transparent hover:border-line hover:bg-elevated transition-all"
+                    >
+                      <div className="w-9 h-9 rounded-lg bg-amber-500/10 text-amber-500 grid place-items-center shrink-0 mt-0.5 group-hover:scale-105 transition-transform">
+                        <Sigma size={18} />
+                      </div>
+                      <div className="min-w-0 flex-1">
+                        <div className="flex items-center justify-between gap-2">
+                          <span className="font-semibold text-sm text-fg group-hover:text-amber-500 transition-colors">
+                            Mathematics for Information Science – I
+                          </span>
+                          <span className="inline-flex items-center gap-1 text-[10px] font-semibold px-2 py-0.5 rounded-full bg-good-soft text-good">
+                            <span className="w-1.5 h-1.5 rounded-full bg-good animate-pulse" />
+                            Live
+                          </span>
+                        </div>
+                        <div className="text-xs text-subtle mt-0.5">
+                          GAMAT101 · S1 · Interactive KaTeX notes, Graph & LPP Lab & PYQs
                         </div>
                       </div>
-                      <span className="inline-flex items-center gap-1 text-[10px] font-medium px-2 py-0.5 rounded bg-surface-2 text-subtle shrink-0">
-                        <Clock size={11} />
-                        Scheduled
-                      </span>
-                    </div>
+                    </a>
+
+                    <a
+                      href="/courses/oop/"
+                      onClick={() => setCoursesOpen(false)}
+                      className="group flex items-start gap-3 p-3 rounded-xl border border-transparent hover:border-line hover:bg-elevated transition-all"
+                    >
+                      <div className="w-9 h-9 rounded-lg bg-red-500/10 text-red-500 grid place-items-center shrink-0 mt-0.5 group-hover:scale-105 transition-transform">
+                        <Code2 size={18} />
+                      </div>
+                      <div className="min-w-0 flex-1">
+                        <div className="flex items-center justify-between gap-2">
+                          <span className="font-semibold text-sm text-fg group-hover:text-red-500 transition-colors">
+                            Object-Oriented Programming (Java)
+                          </span>
+                          <span className="inline-flex items-center gap-1 text-[10px] font-semibold px-2 py-0.5 rounded-full bg-good-soft text-good">
+                            <span className="w-1.5 h-1.5 rounded-full bg-good animate-pulse" />
+                            Live
+                          </span>
+                        </div>
+                        <div className="text-xs text-subtle mt-0.5">
+                          PBCST304 & PBEOT404 · S3 · Notes, animations, flashcards & Java compiler
+                        </div>
+                      </div>
+                    </a>
                   </div>
                 </motion.div>
               )}
@@ -196,6 +225,12 @@ export function Navbar({ section }: { section: string }) {
             </a>
             <a href="/courses/daa/" className="btn h-9 px-3 text-xs font-medium">
               Launch DAA
+            </a>
+            <a href="/courses/maths/" className="btn h-9 px-3 text-xs font-medium">
+              Launch Maths
+            </a>
+            <a href="/courses/oop/" className="btn h-9 px-3 text-xs font-medium">
+              Launch OOP
             </a>
           </div>
 
@@ -261,6 +296,30 @@ export function Navbar({ section }: { section: string }) {
                 <div className="flex items-center gap-2.5">
                   <Workflow size={17} className="text-indigo-500" />
                   <span>Design & Analysis of Algorithms</span>
+                </div>
+                <span className="text-[10px] font-semibold px-2 py-0.5 rounded-full bg-good-soft text-good">Live</span>
+              </a>
+
+              <a
+                href="/courses/maths/"
+                onClick={() => setOpen(false)}
+                className="flex items-center justify-between p-3 rounded-xl border border-line bg-elevated text-sm font-medium"
+              >
+                <div className="flex items-center gap-2.5">
+                  <Sigma size={17} className="text-amber-500" />
+                  <span>Mathematics (GAMAT101)</span>
+                </div>
+                <span className="text-[10px] font-semibold px-2 py-0.5 rounded-full bg-good-soft text-good">Live</span>
+              </a>
+
+              <a
+                href="/courses/oop/"
+                onClick={() => setOpen(false)}
+                className="flex items-center justify-between p-3 rounded-xl border border-line bg-elevated text-sm font-medium"
+              >
+                <div className="flex items-center gap-2.5">
+                  <Code2 size={17} className="text-red-500" />
+                  <span>Object-Oriented Programming (Java)</span>
                 </div>
                 <span className="text-[10px] font-semibold px-2 py-0.5 rounded-full bg-good-soft text-good">Live</span>
               </a>
