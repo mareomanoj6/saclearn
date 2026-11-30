@@ -108,5 +108,24 @@ export const COURSES: CourseItem[] = [
     route: '/courses/oop/',
     accentColor: '#dc2626',
     tags: ['Java', 'In-Browser Compiler', 'OOP Animations', 'Flashcards & Quizzes']
+  },
+  {
+    id: 'ml',
+    code: 'PCCST503',
+    title: 'Machine Learning',
+    semester: 'S5',
+    scheme: 'KTU 2024 Scheme',
+    credits: 4,
+    category: 'Computer Science & Engineering',
+    status: 'live',
+    description: 'All 21 topics of the KTU PCCST503 syllabus with interactive algorithm benches, math intuition from scratch, formula cheat sheets, and syllabus-aligned mock examinations.',
+    route: '/courses/ml/',
+    accentColor: '#0284c7',
+    tags: ['Interactive Benches', 'Supervised & Unsupervised', 'Formula Cheat Sheet', 'Mock Exams'],
+    metrics: {
+      modules: 4,
+      topics: 21,
+      visualizers: 21
+    }
   }
 ]

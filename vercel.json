@@ -64,6 +64,11 @@
       "permanent": false
     },
     {
+      "source": "/courses/ml",
+      "destination": "/courses/ml/",
+      "permanent": false
+    },
+    {
       "source": "/course/daa",
       "destination": "/courses/daa/",
       "permanent": false
@@ -86,6 +91,11 @@
     {
       "source": "/course/oop",
       "destination": "/courses/oop/",
+      "permanent": false
+    },
+    {
+      "source": "/course/ml",
+      "destination": "/courses/ml/",
       "permanent": false
     }
   ],
@@ -293,6 +303,46 @@
     {
       "source": "/course/oop/(.*)",
       "destination": "https://oopinjava.vercel.app/$1"
+    },
+    {
+      "source": "/courses/ml/assets/:path*",
+      "destination": "https://saclearn-ml.vercel.app/assets/:path*"
+    },
+    {
+      "source": "/courses/ml/:file(.*\\.(?:png|svg|ico|jpg|jpeg|webp|json|wasm|css|js|woff|woff2|ttf))",
+      "destination": "https://saclearn-ml.vercel.app/:file"
+    },
+    {
+      "source": "/courses/ml/",
+      "destination": "https://saclearn-ml.vercel.app/"
+    },
+    {
+      "source": "/courses/ml",
+      "destination": "https://saclearn-ml.vercel.app/"
+    },
+    {
+      "source": "/courses/ml/(.*)",
+      "destination": "https://saclearn-ml.vercel.app/$1"
+    },
+    {
+      "source": "/course/ml/assets/:path*",
+      "destination": "https://saclearn-ml.vercel.app/assets/:path*"
+    },
+    {
+      "source": "/course/ml/:file(.*\\.(?:png|svg|ico|jpg|jpeg|webp|json|wasm|css|js|woff|woff2|ttf))",
+      "destination": "https://saclearn-ml.vercel.app/:file"
+    },
+    {
+      "source": "/course/ml/",
+      "destination": "https://saclearn-ml.vercel.app/"
+    },
+    {
+      "source": "/course/ml",
+      "destination": "https://saclearn-ml.vercel.app/"
+    },
+    {
+      "source": "/course/ml/(.*)",
+      "destination": "https://saclearn-ml.vercel.app/$1"
     },
     {
       "source": "/(.*)",
