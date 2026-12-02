@@ -64,8 +64,8 @@
       "permanent": false
     },
     {
-      "source": "/courses/ml",
-      "destination": "/courses/ml/",
+      "source": "/courses/deld",
+      "destination": "/courses/deld/",
       "permanent": false
     },
     {
@@ -94,8 +94,8 @@
       "permanent": false
     },
     {
-      "source": "/course/ml",
-      "destination": "/courses/ml/",
+      "source": "/course/deld",
+      "destination": "/courses/deld/",
       "permanent": false
     }
   ],
@@ -305,44 +305,44 @@
       "destination": "https://oopinjava.vercel.app/$1"
     },
     {
-      "source": "/courses/ml/assets/:path*",
-      "destination": "https://saclearn-ml.vercel.app/assets/:path*"
+      "source": "/courses/deld/assets/:path*",
+      "destination": "https://deld-course.vercel.app/courses/deld/assets/:path*"
     },
     {
-      "source": "/courses/ml/:file(.*\\.(?:png|svg|ico|jpg|jpeg|webp|json|wasm|css|js|woff|woff2|ttf))",
-      "destination": "https://saclearn-ml.vercel.app/:file"
+      "source": "/courses/deld/:file(.*\\.(?:png|svg|ico|jpg|jpeg|webp|json|wasm|css|js|woff|woff2|ttf))",
+      "destination": "https://deld-course.vercel.app/courses/deld/:file"
     },
     {
-      "source": "/courses/ml/",
-      "destination": "https://saclearn-ml.vercel.app/"
+      "source": "/courses/deld/",
+      "destination": "https://deld-course.vercel.app/"
     },
     {
-      "source": "/courses/ml",
-      "destination": "https://saclearn-ml.vercel.app/"
+      "source": "/courses/deld",
+      "destination": "https://deld-course.vercel.app/"
     },
     {
-      "source": "/courses/ml/(.*)",
-      "destination": "https://saclearn-ml.vercel.app/$1"
+      "source": "/courses/deld/(.*)",
+      "destination": "https://deld-course.vercel.app/courses/deld/$1"
     },
     {
-      "source": "/course/ml/assets/:path*",
-      "destination": "https://saclearn-ml.vercel.app/assets/:path*"
+      "source": "/course/deld/assets/:path*",
+      "destination": "https://deld-course.vercel.app/courses/deld/assets/:path*"
     },
     {
-      "source": "/course/ml/:file(.*\\.(?:png|svg|ico|jpg|jpeg|webp|json|wasm|css|js|woff|woff2|ttf))",
-      "destination": "https://saclearn-ml.vercel.app/:file"
+      "source": "/course/deld/:file(.*\\.(?:png|svg|ico|jpg|jpeg|webp|json|wasm|css|js|woff|woff2|ttf))",
+      "destination": "https://deld-course.vercel.app/courses/deld/:file"
     },
     {
-      "source": "/course/ml/",
-      "destination": "https://saclearn-ml.vercel.app/"
+      "source": "/course/deld/",
+      "destination": "https://deld-course.vercel.app/"
     },
     {
-      "source": "/course/ml",
-      "destination": "https://saclearn-ml.vercel.app/"
+      "source": "/course/deld",
+      "destination": "https://deld-course.vercel.app/"
     },
     {
-      "source": "/course/ml/(.*)",
-      "destination": "https://saclearn-ml.vercel.app/$1"
+      "source": "/course/deld/(.*)",
+      "destination": "https://deld-course.vercel.app/courses/deld/$1"
     },
     {
       "source": "/(.*)",

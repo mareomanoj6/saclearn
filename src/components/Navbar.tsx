@@ -13,7 +13,7 @@ import {
   Workflow,
   Sigma,
   Code2,
-  BrainCircuit
+  CircuitBoard
 } from 'lucide-react'
 import { href } from '../lib/router'
 import { useTheme } from '../lib/theme'
@@ -206,17 +206,17 @@ export function Navbar({ section }: { section: string }) {
                     </a>
 
                     <a
-                      href="/courses/ml/"
+                      href="/courses/deld/"
                       onClick={() => setCoursesOpen(false)}
                       className="group flex items-start gap-3 p-3 rounded-xl border border-transparent hover:border-line hover:bg-elevated transition-all"
                     >
-                      <div className="w-9 h-9 rounded-lg bg-sky-500/10 text-sky-500 grid place-items-center shrink-0 mt-0.5 group-hover:scale-105 transition-transform">
-                        <BrainCircuit size={18} />
+                      <div className="w-9 h-9 rounded-lg bg-teal-500/10 text-teal-500 grid place-items-center shrink-0 mt-0.5 group-hover:scale-105 transition-transform">
+                        <CircuitBoard size={18} />
                       </div>
                       <div className="min-w-0 flex-1">
                         <div className="flex items-center justify-between gap-2">
-                          <span className="font-semibold text-sm text-fg group-hover:text-sky-500 transition-colors">
-                            Machine Learning
+                          <span className="font-semibold text-sm text-fg group-hover:text-teal-500 transition-colors">
+                            Digital Electronics & Logic Design
                           </span>
                           <span className="inline-flex items-center gap-1 text-[10px] font-semibold px-2 py-0.5 rounded-full bg-good-soft text-good">
                             <span className="w-1.5 h-1.5 rounded-full bg-good animate-pulse" />
@@ -224,7 +224,7 @@ export function Navbar({ section }: { section: string }) {
                           </span>
                         </div>
                         <div className="text-xs text-subtle mt-0.5">
-                          PCCST503 · S5 · Interactive algorithm benches, cheat sheet & mock exams
+                          GAEST305 & PBEOT304 · S3 · Logic gates, K-maps, FSMs & Verilog runner
                         </div>
                       </div>
                     </a>
@@ -257,8 +257,8 @@ export function Navbar({ section }: { section: string }) {
             <a href="/courses/oop/" className="btn h-9 px-3 text-xs font-medium">
               Launch OOP
             </a>
-            <a href="/courses/ml/" className="btn h-9 px-3 text-xs font-medium">
-              Launch ML
+            <a href="/courses/deld/" className="btn h-9 px-3 text-xs font-medium">
+              Launch DELD
             </a>
           </div>
 
@@ -353,13 +353,13 @@ export function Navbar({ section }: { section: string }) {
               </a>
 
               <a
-                href="/courses/ml/"
+                href="/courses/deld/"
                 onClick={() => setOpen(false)}
                 className="flex items-center justify-between p-3 rounded-xl border border-line bg-elevated text-sm font-medium"
               >
                 <div className="flex items-center gap-2.5">
-                  <BrainCircuit size={17} className="text-sky-500" />
-                  <span>Machine Learning (PCCST503)</span>
+                  <CircuitBoard size={17} className="text-teal-500" />
+                  <span>Digital Electronics & Logic Design</span>
                 </div>
                 <span className="text-[10px] font-semibold px-2 py-0.5 rounded-full bg-good-soft text-good">Live</span>
               </a>

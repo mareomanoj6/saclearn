@@ -110,22 +110,17 @@ export const COURSES: CourseItem[] = [
     tags: ['Java', 'In-Browser Compiler', 'OOP Animations', 'Flashcards & Quizzes']
   },
   {
-    id: 'ml',
-    code: 'PCCST503',
-    title: 'Machine Learning',
-    semester: 'S5',
+    id: 'deld',
+    code: 'GAEST305 & PBEOT304',
+    title: 'Digital Electronics and Logic System Design',
+    semester: 'S3',
     scheme: 'KTU 2024 Scheme',
     credits: 4,
     category: 'Computer Science & Engineering',
     status: 'live',
-    description: 'All 21 topics of the KTU PCCST503 syllabus with interactive algorithm benches, math intuition from scratch, formula cheat sheets, and syllabus-aligned mock examinations.',
-    route: '/courses/ml/',
-    accentColor: '#0284c7',
-    tags: ['Interactive Benches', 'Supervised & Unsupervised', 'Formula Cheat Sheet', 'Mock Exams'],
-    metrics: {
-      modules: 4,
-      topics: 21,
-      visualizers: 21
-    }
+    description: 'Number systems, logic gates, Karnaugh maps, MSI combinational blocks, flip-flops, and finite state machines with interactive circuit simulations and an in-browser Verilog runner.',
+    route: '/courses/deld/',
+    accentColor: '#0d9488',
+    tags: ['Logic Gates & K-Maps', 'Flip-Flops & FSMs', 'Circuit Simulations', 'In-Browser Verilog']
   }
 ]
