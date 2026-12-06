@@ -39,12 +39,12 @@
   ],
   "redirects": [
     {
-      "source": "/courses/daa",
-      "destination": "/courses/daa/",
+      "source": "/courses/atp",
+      "destination": "/courses/atp/",
       "permanent": false
     },
     {
-      "source": "/courses/atp",
+      "source": "/course/atp",
       "destination": "/courses/atp/",
       "permanent": false
     },
@@ -54,7 +54,27 @@
       "permanent": false
     },
     {
+      "source": "/course/dsa",
+      "destination": "/courses/dsa/",
+      "permanent": false
+    },
+    {
+      "source": "/courses/daa",
+      "destination": "/courses/daa/",
+      "permanent": false
+    },
+    {
+      "source": "/course/daa",
+      "destination": "/courses/daa/",
+      "permanent": false
+    },
+    {
       "source": "/courses/gamat101",
+      "destination": "/courses/gamat101/",
+      "permanent": false
+    },
+    {
+      "source": "/course/gamat101",
       "destination": "/courses/gamat101/",
       "permanent": false
     },
@@ -64,38 +84,28 @@
       "permanent": false
     },
     {
-      "source": "/courses/deld",
-      "destination": "/courses/deld/",
-      "permanent": false
-    },
-    {
-      "source": "/course/daa",
-      "destination": "/courses/daa/",
-      "permanent": false
-    },
-    {
-      "source": "/course/atp",
-      "destination": "/courses/atp/",
-      "permanent": false
-    },
-    {
-      "source": "/course/dsa",
-      "destination": "/courses/dsa/",
-      "permanent": false
-    },
-    {
-      "source": "/course/gamat101",
-      "destination": "/courses/gamat101/",
-      "permanent": false
-    },
-    {
       "source": "/course/oop",
       "destination": "/courses/oop/",
       "permanent": false
     },
     {
+      "source": "/courses/deld",
+      "destination": "/courses/deld/",
+      "permanent": false
+    },
+    {
       "source": "/course/deld",
       "destination": "/courses/deld/",
+      "permanent": false
+    },
+    {
+      "source": "/courses/em",
+      "destination": "/courses/em/",
+      "permanent": false
+    },
+    {
+      "source": "/course/em",
+      "destination": "/courses/em/",
       "permanent": false
     }
   ],
@@ -109,7 +119,7 @@
       "destination": "https://sac-learn-atp.vercel.app/assets/:path*"
     },
     {
-      "source": "/courses/atp/:file(.*\\.(?:png|svg|ico|jpg|jpeg|webp|json|wasm))",
+      "source": "/courses/atp/:file(.*\\\\.(?:png|svg|ico|jpg|jpeg|webp|json|wasm|css|js|woff|woff2|ttf))",
       "destination": "https://sac-learn-atp.vercel.app/:file"
     },
     {
@@ -129,7 +139,7 @@
       "destination": "https://sac-learn-atp.vercel.app/assets/:path*"
     },
     {
-      "source": "/course/atp/:file(.*\\.(?:png|svg|ico|jpg|jpeg|webp|json|wasm))",
+      "source": "/course/atp/:file(.*\\\\.(?:png|svg|ico|jpg|jpeg|webp|json|wasm|css|js|woff|woff2|ttf))",
       "destination": "https://sac-learn-atp.vercel.app/:file"
     },
     {
@@ -149,8 +159,8 @@
       "destination": "https://atlas-sac.vercel.app/assets/:path*"
     },
     {
-      "source": "/courses/dsa/sac_learn_logo.png",
-      "destination": "https://atlas-sac.vercel.app/sac_learn_logo.png"
+      "source": "/courses/dsa/:file(.*\\\\.(?:png|svg|ico|jpg|jpeg|webp|json|wasm|css|js|woff|woff2|ttf))",
+      "destination": "https://atlas-sac.vercel.app/:file"
     },
     {
       "source": "/courses/dsa/",
@@ -169,8 +179,8 @@
       "destination": "https://atlas-sac.vercel.app/assets/:path*"
     },
     {
-      "source": "/course/dsa/sac_learn_logo.png",
-      "destination": "https://atlas-sac.vercel.app/sac_learn_logo.png"
+      "source": "/course/dsa/:file(.*\\\\.(?:png|svg|ico|jpg|jpeg|webp|json|wasm|css|js|woff|woff2|ttf))",
+      "destination": "https://atlas-sac.vercel.app/:file"
     },
     {
       "source": "/course/dsa/",
@@ -189,7 +199,7 @@
       "destination": "https://saclearn-daa.vercel.app/assets/:path*"
     },
     {
-      "source": "/courses/daa/:file(.*\\.(?:png|svg|ico|jpg|jpeg|webp|json|wasm))",
+      "source": "/courses/daa/:file(.*\\\\.(?:png|svg|ico|jpg|jpeg|webp|json|wasm|css|js|woff|woff2|ttf))",
       "destination": "https://saclearn-daa.vercel.app/:file"
     },
     {
@@ -209,7 +219,7 @@
       "destination": "https://saclearn-daa.vercel.app/assets/:path*"
     },
     {
-      "source": "/course/daa/:file(.*\\.(?:png|svg|ico|jpg|jpeg|webp|json|wasm))",
+      "source": "/course/daa/:file(.*\\\\.(?:png|svg|ico|jpg|jpeg|webp|json|wasm|css|js|woff|woff2|ttf))",
       "destination": "https://saclearn-daa.vercel.app/:file"
     },
     {
@@ -229,7 +239,7 @@
       "destination": "https://saclearn-gamat101.vercel.app/assets/:path*"
     },
     {
-      "source": "/courses/gamat101/:file(.*\\.(?:png|svg|ico|jpg|jpeg|webp|json|wasm|css|js|woff|woff2|ttf))",
+      "source": "/courses/gamat101/:file(.*\\\\.(?:png|svg|ico|jpg|jpeg|webp|json|wasm|css|js|woff|woff2|ttf))",
       "destination": "https://saclearn-gamat101.vercel.app/:file"
     },
     {
@@ -249,7 +259,7 @@
       "destination": "https://saclearn-gamat101.vercel.app/assets/:path*"
     },
     {
-      "source": "/course/gamat101/:file(.*\\.(?:png|svg|ico|jpg|jpeg|webp|json|wasm|css|js|woff|woff2|ttf))",
+      "source": "/course/gamat101/:file(.*\\\\.(?:png|svg|ico|jpg|jpeg|webp|json|wasm|css|js|woff|woff2|ttf))",
       "destination": "https://saclearn-gamat101.vercel.app/:file"
     },
     {
@@ -269,7 +279,7 @@
       "destination": "https://oopinjava.vercel.app/assets/:path*"
     },
     {
-      "source": "/courses/oop/:file(.*\\.(?:png|svg|ico|jpg|jpeg|webp|json|wasm|css|js|woff|woff2|ttf))",
+      "source": "/courses/oop/:file(.*\\\\.(?:png|svg|ico|jpg|jpeg|webp|json|wasm|css|js|woff|woff2|ttf))",
       "destination": "https://oopinjava.vercel.app/:file"
     },
     {
@@ -289,7 +299,7 @@
       "destination": "https://oopinjava.vercel.app/assets/:path*"
     },
     {
-      "source": "/course/oop/:file(.*\\.(?:png|svg|ico|jpg|jpeg|webp|json|wasm|css|js|woff|woff2|ttf))",
+      "source": "/course/oop/:file(.*\\\\.(?:png|svg|ico|jpg|jpeg|webp|json|wasm|css|js|woff|woff2|ttf))",
       "destination": "https://oopinjava.vercel.app/:file"
     },
     {
@@ -309,7 +319,7 @@
       "destination": "https://deld-course.vercel.app/courses/deld/assets/:path*"
     },
     {
-      "source": "/courses/deld/:file(.*\\.(?:png|svg|ico|jpg|jpeg|webp|json|wasm|css|js|woff|woff2|ttf))",
+      "source": "/courses/deld/:file(.*\\\\.(?:png|svg|ico|jpg|jpeg|webp|json|wasm|css|js|woff|woff2|ttf))",
       "destination": "https://deld-course.vercel.app/courses/deld/:file"
     },
     {
@@ -329,7 +339,7 @@
       "destination": "https://deld-course.vercel.app/courses/deld/assets/:path*"
     },
     {
-      "source": "/course/deld/:file(.*\\.(?:png|svg|ico|jpg|jpeg|webp|json|wasm|css|js|woff|woff2|ttf))",
+      "source": "/course/deld/:file(.*\\\\.(?:png|svg|ico|jpg|jpeg|webp|json|wasm|css|js|woff|woff2|ttf))",
       "destination": "https://deld-course.vercel.app/courses/deld/:file"
     },
     {
@@ -343,6 +353,46 @@
     {
       "source": "/course/deld/(.*)",
       "destination": "https://deld-course.vercel.app/courses/deld/$1"
+    },
+    {
+      "source": "/courses/em/assets/:path*",
+      "destination": "https://saclearn-gcest103.vercel.app/assets/:path*"
+    },
+    {
+      "source": "/courses/em/:file(.*\\\\.(?:png|svg|ico|jpg|jpeg|webp|json|wasm|css|js|woff|woff2|ttf))",
+      "destination": "https://saclearn-gcest103.vercel.app/:file"
+    },
+    {
+      "source": "/courses/em/",
+      "destination": "https://saclearn-gcest103.vercel.app/"
+    },
+    {
+      "source": "/courses/em",
+      "destination": "https://saclearn-gcest103.vercel.app/"
+    },
+    {
+      "source": "/courses/em/(.*)",
+      "destination": "https://saclearn-gcest103.vercel.app/$1"
+    },
+    {
+      "source": "/course/em/assets/:path*",
+      "destination": "https://saclearn-gcest103.vercel.app/assets/:path*"
+    },
+    {
+      "source": "/course/em/:file(.*\\\\.(?:png|svg|ico|jpg|jpeg|webp|json|wasm|css|js|woff|woff2|ttf))",
+      "destination": "https://saclearn-gcest103.vercel.app/:file"
+    },
+    {
+      "source": "/course/em/",
+      "destination": "https://saclearn-gcest103.vercel.app/"
+    },
+    {
+      "source": "/course/em",
+      "destination": "https://saclearn-gcest103.vercel.app/"
+    },
+    {
+      "source": "/course/em/(.*)",
+      "destination": "https://saclearn-gcest103.vercel.app/$1"
     },
     {
       "source": "/(.*)",

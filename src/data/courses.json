@@ -14,7 +14,12 @@
     "route": "/courses/atp/",
     "accentColor": "#2563eb",
     "icon": "terminal",
-    "tags": ["Python", "Algorithms", "Interactive Visualizers", "PYQ Analysis"],
+    "tags": [
+      "Python",
+      "Algorithms",
+      "Interactive Visualizers",
+      "PYQ Analysis"
+    ],
     "metrics": {
       "modules": 4,
       "topics": 16,
@@ -36,7 +41,13 @@
     "route": "/courses/dsa/",
     "accentColor": "#059669",
     "icon": "cpu",
-    "tags": ["Trees & Graphs", "Visual Simulations", "Memory Allocation", "C Code", "Sorting"],
+    "tags": [
+      "Trees & Graphs",
+      "Visual Simulations",
+      "Memory Allocation",
+      "C Code",
+      "Sorting"
+    ],
     "metrics": {
       "modules": 5,
       "topics": 24,
@@ -58,7 +69,13 @@
     "route": "/courses/daa/",
     "accentColor": "#7c3aed",
     "icon": "workflow",
-    "tags": ["Algorithm Benches", "Asymptotic Proofs", "Dynamic Programming", "Loop Analysis", "Mock Exams"],
+    "tags": [
+      "Algorithm Benches",
+      "Asymptotic Proofs",
+      "Dynamic Programming",
+      "Loop Analysis",
+      "Mock Exams"
+    ],
     "metrics": {
       "modules": 5,
       "topics": 28,
@@ -80,7 +97,13 @@
     "route": "/courses/gamat101/",
     "accentColor": "#d97706",
     "icon": "sigma",
-    "tags": ["Calculus", "Multivariable", "Graph & LPP Lab", "KaTeX Notes", "PYQ Papers"],
+    "tags": [
+      "Calculus",
+      "Multivariable",
+      "Graph & LPP Lab",
+      "KaTeX Notes",
+      "PYQ Papers"
+    ],
     "metrics": {
       "modules": 4,
       "topics": 49,
@@ -102,7 +125,12 @@
     "route": "/courses/oop/",
     "accentColor": "#dc2626",
     "icon": "code2",
-    "tags": ["Java", "In-Browser Compiler", "OOP Animations", "Flashcards & Quizzes"]
+    "tags": [
+      "Java",
+      "In-Browser Compiler",
+      "OOP Animations",
+      "Flashcards & Quizzes"
+    ]
   },
   {
     "id": "deld",
@@ -119,6 +147,39 @@
     "route": "/courses/deld/",
     "accentColor": "#0d9488",
     "icon": "circuit-board",
-    "tags": ["Logic Gates & K-Maps", "Flip-Flops & FSMs", "Circuit Simulations", "In-Browser Verilog"]
+    "tags": [
+      "Logic Gates & K-Maps",
+      "Flip-Flops & FSMs",
+      "Circuit Simulations",
+      "In-Browser Verilog"
+    ]
+  },
+  {
+    "id": "em",
+    "code": "GCEST103",
+    "title": "Engineering Mechanics",
+    "shortLabel": "EM",
+    "navSubtitle": "GCEST103 - Master Engineering Mechanics with topics and interactive labs.",
+    "semester": "S1",
+    "scheme": "KTU 2024 Scheme",
+    "credits": 3,
+    "category": "Computer Science & Engineering",
+    "status": "live",
+    "description": "Master Statics, Friction, Centroids, Moments of Inertia, Rectilinear & Curvilinear Dynamics, Projectiles, and Rigid-Body Rotation — with 19 structured topics, interactive physics labs, 48 flashcards, and every 2024–2026 university PYQ solved step-by-step.",
+    "route": "/courses/em/",
+    "accentColor": "#2563eb",
+    "icon": "terminal",
+    "tags": [
+      "EM",
+      "Engineering Mechanics",
+      "Friction",
+      "Moments of Inertia",
+      "Curvilinear"
+    ],
+    "metrics": {
+      "modules": 4,
+      "topics": 19,
+      "visualizers": 19
+    }
   }
 ]
