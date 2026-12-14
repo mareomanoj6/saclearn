@@ -210,5 +210,32 @@
       "topics": 11,
       "visualizers": 8
     }
+  },
+  {
+    "id": "electrical",
+    "code": "GXEST104",
+    "title": "Introduction to Electrical Engineering",
+    "shortLabel": "Electrical",
+    "navSubtitle": "GXEST104 - DC Electric Circuits & Magnetic Circuits, Electromagnetic Induction, AC Fundamentals, AC Circuits & Three-Phase Systems.",
+    "semester": "S1",
+    "scheme": "KTU 2024 Scheme",
+    "credits": 4,
+    "category": "Computer Science & Engineering",
+    "status": "live",
+    "description": "Covers Module 1 (DC Electric Circuits & Magnetic Circuits) and Module 2 (Electromagnetic Induction, AC Fundamentals, AC Circuits & Three-Phase Systems), grounded in your reference chapters with interactive step-by-step benches, full derivations, live playgrounds, and an organised question bank",
+    "route": "/courses/electrical/",
+    "accentColor": "#2563eb",
+    "icon": "circuit-board",
+    "tags": [
+      "DC Electric Circuits",
+      "Magnetic Circuits",
+      "AC Circuits",
+      "AC Fundamentals"
+    ],
+    "metrics": {
+      "modules": 2,
+      "topics": 10,
+      "visualizers": 11
+    }
   }
 ]

@@ -117,6 +117,16 @@
       "source": "/course/electronics",
       "destination": "/courses/electronics/",
       "permanent": false
+    },
+    {
+      "source": "/courses/electrical",
+      "destination": "/courses/electrical/",
+      "permanent": false
+    },
+    {
+      "source": "/course/electrical",
+      "destination": "/courses/electrical/",
+      "permanent": false
     }
   ],
   "rewrites": [
@@ -443,6 +453,46 @@
     {
       "source": "/course/electronics/(.*)",
       "destination": "https://saclearn-gxest104.vercel.app/$1"
+    },
+    {
+      "source": "/courses/electrical/assets/:path*",
+      "destination": "https://ksubeewebsite.vercel.app/assets/:path*"
+    },
+    {
+      "source": "/courses/electrical/:file(.*\\\\.(?:png|svg|ico|jpg|jpeg|webp|json|wasm|css|js|woff|woff2|ttf))",
+      "destination": "https://ksubeewebsite.vercel.app/:file"
+    },
+    {
+      "source": "/courses/electrical/",
+      "destination": "https://ksubeewebsite.vercel.app/"
+    },
+    {
+      "source": "/courses/electrical",
+      "destination": "https://ksubeewebsite.vercel.app/"
+    },
+    {
+      "source": "/courses/electrical/(.*)",
+      "destination": "https://ksubeewebsite.vercel.app/$1"
+    },
+    {
+      "source": "/course/electrical/assets/:path*",
+      "destination": "https://ksubeewebsite.vercel.app/assets/:path*"
+    },
+    {
+      "source": "/course/electrical/:file(.*\\\\.(?:png|svg|ico|jpg|jpeg|webp|json|wasm|css|js|woff|woff2|ttf))",
+      "destination": "https://ksubeewebsite.vercel.app/:file"
+    },
+    {
+      "source": "/course/electrical/",
+      "destination": "https://ksubeewebsite.vercel.app/"
+    },
+    {
+      "source": "/course/electrical",
+      "destination": "https://ksubeewebsite.vercel.app/"
+    },
+    {
+      "source": "/course/electrical/(.*)",
+      "destination": "https://ksubeewebsite.vercel.app/$1"
     },
     {
       "source": "/(.*)",
