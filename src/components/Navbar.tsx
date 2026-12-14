@@ -27,6 +27,7 @@ export function Navbar({ section }: { section: string }) {
 
   const dropdownRef = useRef<HTMLDivElement>(null)
   const paletteInputRef = useRef<HTMLInputElement>(null)
+  const paletteListRef = useRef<HTMLDivElement>(null)
 
   const liveCourses = useMemo(() => COURSES.filter(c => c.status === 'live'), [])
   const groupedLiveCourses = useMemo(() => groupCoursesBySemester(liveCourses), [liveCourses])
@@ -39,6 +40,12 @@ export function Navbar({ section }: { section: string }) {
   useEffect(() => {
     setActiveIndex(0)
   }, [paletteQuery, paletteOpen])
+
+  useEffect(() => {
+    if (!paletteOpen) return
+    const activeEl = paletteListRef.current?.querySelector<HTMLElement>('[data-palette-active="true"]')
+    activeEl?.scrollIntoView({ block: 'nearest' })
+  }, [activeIndex, paletteOpen])
 
   useEffect(() => {
     if (paletteOpen) {
@@ -136,7 +143,7 @@ export function Navbar({ section }: { section: string }) {
                     animate={{ opacity: 1, y: 0, scale: 1 }}
                     exit={{ opacity: 0, y: 6, scale: 0.98 }}
                     transition={{ duration: 0.16, ease: [0.22, 1, 0.36, 1] }}
-                    className="absolute left-0 top-full mt-2 w-[640px] max-w-[calc(100vw-2rem)] max-h-[75vh] overflow-y-auto p-3.5 rounded-2xl border border-line bg-[var(--toolbar-bg)] backdrop-blur-2xl shadow-2xl z-50 scrollbar-thin"
+                    className="absolute left-1/2 -translate-x-1/2 lg:left-0 lg:translate-x-0 top-full mt-2 w-[min(640px,calc(100vw-2rem))] max-h-[75vh] overflow-y-auto p-3.5 rounded-2xl border border-line bg-[var(--toolbar-bg)] backdrop-blur-2xl shadow-2xl z-50 scrollbar-thin"
                   >
                     <div className="flex items-center justify-between px-2 pb-2 mb-2 border-b border-line/70">
                       <span className="text-[11px] font-semibold tracking-wider uppercase text-subtle">
@@ -357,7 +364,7 @@ export function Navbar({ section }: { section: string }) {
                 </button>
               </div>
 
-              <div className="max-h-[55vh] overflow-y-auto p-2 scrollbar-thin">
+              <div ref={paletteListRef} className="max-h-[55vh] overflow-y-auto p-2 scrollbar-thin">
                 {paletteResults.length === 0 ? (
                   <div className="py-10 px-4 text-center">
                     <p className="text-sm text-muted">No courses match "{paletteQuery}".</p>
@@ -378,6 +385,7 @@ export function Navbar({ section }: { section: string }) {
                       return (
                         <a
                           key={course.id}
+                          data-palette-active={isActive}
                           href={isLive ? course.route : undefined}
                           onMouseEnter={() => setActiveIndex(idx)}
                           onClick={e => {

@@ -82,6 +82,14 @@ export function getRecentCourseIds(): string[] {
   }
 }
 
+export const RECENT_COURSES_EVENT = 'saclearn-recent-courses-updated'
+
+function notifyRecentUpdated() {
+  if (typeof window !== 'undefined') {
+    window.dispatchEvent(new Event(RECENT_COURSES_EVENT))
+  }
+}
+
 export function recordCourseVisit(courseId: string): string[] {
   const next = [courseId, ...getRecentCourseIds().filter(id => id !== courseId)].slice(0, MAX_RECENT_COURSES)
   try {
@@ -89,6 +97,7 @@ export function recordCourseVisit(courseId: string): string[] {
   } catch {
     return next
   }
+  notifyRecentUpdated()
   return next
 }
 
@@ -98,4 +107,5 @@ export function clearRecentCourses(): void {
   } catch {
     return
   }
+  notifyRecentUpdated()
 }

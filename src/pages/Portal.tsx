@@ -1,4 +1,4 @@
-import { useState, useMemo } from 'react'
+import { useState, useMemo, useEffect } from 'react'
 import { motion } from 'framer-motion'
 import {
   ArrowRight,
@@ -16,6 +16,7 @@ import { COURSES, type CourseItem } from '../data/courses'
 import { LINKS } from '../data/links'
 import { CourseIcon } from '../components/CourseIcon'
 import {
+  RECENT_COURSES_EVENT,
   clearRecentCourses,
   getRecentCourseIds,
   getUniqueSemesters,
@@ -156,6 +157,20 @@ export function Portal() {
   const [semesterFilter, setSemesterFilter] = useState<string>('ALL')
   const [searchQuery, setSearchQuery] = useState('')
   const [recentIds, setRecentIds] = useState<string[]>(() => getRecentCourseIds())
+
+  useEffect(() => {
+    function syncRecent() {
+      setRecentIds(getRecentCourseIds())
+    }
+    window.addEventListener(RECENT_COURSES_EVENT, syncRecent)
+    window.addEventListener('storage', syncRecent)
+    window.addEventListener('pageshow', syncRecent)
+    return () => {
+      window.removeEventListener(RECENT_COURSES_EVENT, syncRecent)
+      window.removeEventListener('storage', syncRecent)
+      window.removeEventListener('pageshow', syncRecent)
+    }
+  }, [])
 
   const liveCount = useMemo(() => COURSES.filter(c => c.status === 'live').length, [])
   const pipelineCount = useMemo(() => COURSES.filter(c => c.status !== 'live').length, [])
