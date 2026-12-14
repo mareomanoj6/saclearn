@@ -181,5 +181,34 @@
       "topics": 19,
       "visualizers": 19
     }
+  },
+  {
+    "id": "electronics",
+    "code": "GXEST104",
+    "title": "Introduction to Electronics Engineering",
+    "shortLabel": "Electronics",
+    "navSubtitle": "GXEST104 - Learn devices, rectifiers, BJTs, MOSFETs, and instrumentation.",
+    "semester": "S1",
+    "scheme": "KTU 2024 Scheme",
+    "credits": 4,
+    "category": "Computer Science & Engineering",
+    "status": "live",
+    "description": "Learn electronic devices, rectifiers, BJTs, MOSFETs, communication systems, and instrumentation through clear visual schematics, step-by-step live benches, interactive mind maps, active-recall flashcards, and official CET/KTU PYQ analytics.",
+    "route": "/courses/electronics/",
+    "accentColor": "#2563eb",
+    "icon": "circuit-board",
+    "tags": [
+      "Electronics",
+      "Rectifiers",
+      "BJTs",
+      "MOSFETs",
+      "instrumentation",
+      "circuits"
+    ],
+    "metrics": {
+      "modules": 2,
+      "topics": 11,
+      "visualizers": 8
+    }
   }
 ]

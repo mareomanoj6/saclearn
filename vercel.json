@@ -107,6 +107,16 @@
       "source": "/course/em",
       "destination": "/courses/em/",
       "permanent": false
+    },
+    {
+      "source": "/courses/electronics",
+      "destination": "/courses/electronics/",
+      "permanent": false
+    },
+    {
+      "source": "/course/electronics",
+      "destination": "/courses/electronics/",
+      "permanent": false
     }
   ],
   "rewrites": [
@@ -393,6 +403,46 @@
     {
       "source": "/course/em/(.*)",
       "destination": "https://saclearn-gcest103.vercel.app/$1"
+    },
+    {
+      "source": "/courses/electronics/assets/:path*",
+      "destination": "https://saclearn-gxest104.vercel.app/assets/:path*"
+    },
+    {
+      "source": "/courses/electronics/:file(.*\\\\.(?:png|svg|ico|jpg|jpeg|webp|json|wasm|css|js|woff|woff2|ttf))",
+      "destination": "https://saclearn-gxest104.vercel.app/:file"
+    },
+    {
+      "source": "/courses/electronics/",
+      "destination": "https://saclearn-gxest104.vercel.app/"
+    },
+    {
+      "source": "/courses/electronics",
+      "destination": "https://saclearn-gxest104.vercel.app/"
+    },
+    {
+      "source": "/courses/electronics/(.*)",
+      "destination": "https://saclearn-gxest104.vercel.app/$1"
+    },
+    {
+      "source": "/course/electronics/assets/:path*",
+      "destination": "https://saclearn-gxest104.vercel.app/assets/:path*"
+    },
+    {
+      "source": "/course/electronics/:file(.*\\\\.(?:png|svg|ico|jpg|jpeg|webp|json|wasm|css|js|woff|woff2|ttf))",
+      "destination": "https://saclearn-gxest104.vercel.app/:file"
+    },
+    {
+      "source": "/course/electronics/",
+      "destination": "https://saclearn-gxest104.vercel.app/"
+    },
+    {
+      "source": "/course/electronics",
+      "destination": "https://saclearn-gxest104.vercel.app/"
+    },
+    {
+      "source": "/course/electronics/(.*)",
+      "destination": "https://saclearn-gxest104.vercel.app/$1"
     },
     {
       "source": "/(.*)",
