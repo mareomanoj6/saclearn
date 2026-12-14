@@ -2,6 +2,7 @@ import { useEffect } from 'react'
 import { useRoute } from './lib/router'
 import { Navbar } from './components/Navbar'
 import { Footer } from './components/Footer'
+import { Snowfall } from './components/Snowfall'
 import { About } from './pages/About'
 import { Portal } from './pages/Portal'
 
@@ -35,10 +36,13 @@ export default function App() {
   }
 
   return (
-    <div className="min-h-[100dvh] flex flex-col">
-      <Navbar section={section} />
-      <main className="flex-1">{page}</main>
-      <Footer />
-    </div>
+    <>
+      <Snowfall />
+      <div className="relative z-[1] min-h-[100dvh] flex flex-col">
+        <Navbar section={section} />
+        <main className="flex-1">{page}</main>
+        <Footer />
+      </div>
+    </>
   )
 }

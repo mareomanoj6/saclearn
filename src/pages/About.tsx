@@ -12,7 +12,7 @@ const WHAT_WE_DO = [
 
 function Card({ title, children, icon }: { title: string; children: React.ReactNode; icon?: React.ReactNode }) {
   return (
-    <section className="rounded-2xl border border-line p-5 sm:p-6 lg:p-7 flex flex-col h-full bg-surface">
+    <section className="card p-5 sm:p-6 lg:p-7 flex flex-col h-full">
       <h2 className="text-xl font-semibold mb-4 flex items-center gap-2 text-accent">
         {icon}
         {title}
@@ -35,7 +35,7 @@ function LinkRow({ icon, name, sub, url }: { icon: React.ReactNode; name: string
       {url && <ExternalLink size={15} className="text-subtle group-hover:text-accent transition-colors shrink-0" />}
     </>
   )
-  const cls = 'group min-w-0 flex items-center gap-3 rounded-xl border border-line p-3 bg-elevated'
+  const cls = 'group min-w-0 flex items-center gap-3 rounded-xl border border-line p-3 bg-elevated/75'
   return url
     ? <a href={url} target="_blank" rel="noopener noreferrer" className={cls + ' hover:border-accent transition-colors'}>{inner}</a>
     : <div className={cls + ' opacity-70'}>{inner}</div>
@@ -43,7 +43,7 @@ function LinkRow({ icon, name, sub, url }: { icon: React.ReactNode; name: string
 
 function ManagerCard({ name, phone, waUrl }: Manager) {
   return (
-    <div className="rounded-xl border border-line p-4 bg-elevated flex flex-col sm:flex-row sm:items-center justify-between gap-3 group hover:border-accent transition-colors">
+    <div className="rounded-xl border border-line p-4 bg-elevated/75 flex flex-col sm:flex-row sm:items-center justify-between gap-3 group hover:border-accent transition-colors">
       <div>
         <div className="font-semibold text-fg text-sm">{name}</div>
         <div className="text-xs text-subtle mt-0.5">Website Manager</div>
