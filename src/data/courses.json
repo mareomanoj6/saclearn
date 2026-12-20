@@ -167,7 +167,7 @@
     "status": "live",
     "description": "Master Statics, Friction, Centroids, Moments of Inertia, Rectilinear & Curvilinear Dynamics, Projectiles, and Rigid-Body Rotation — with 19 structured topics, interactive physics labs, 48 flashcards, and every 2024–2026 university PYQ solved step-by-step.",
     "route": "/courses/em/",
-    "accentColor": "#2563eb",
+    "accentColor": "#d73920",
     "icon": "sigma",
     "tags": [
       "EM",
