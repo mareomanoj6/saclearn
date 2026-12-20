@@ -195,7 +195,7 @@
     "status": "live",
     "description": "Learn electronic devices, rectifiers, BJTs, MOSFETs, communication systems, and instrumentation through clear visual schematics, step-by-step live benches, interactive mind maps, active-recall flashcards, and official CET/KTU PYQ analytics.",
     "route": "/courses/electronics/",
-    "accentColor": "#2563eb",
+    "accentColor": "#ff8605",
     "icon": "circuit-board",
     "tags": [
       "Electronics",
