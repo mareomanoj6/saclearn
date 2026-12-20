@@ -32,8 +32,8 @@ function CourseCard({
   const isDev = course.status === 'development'
   const metrics = course.metrics
 
-  return (
-    <div className="card flex flex-col justify-between p-5 transition-colors duration-150 hover:border-subtle/50">
+  const content = (
+    <>
       <div>
         <div className="flex items-center justify-between gap-2 mb-3">
           <div className="flex items-center gap-2 min-w-0">
@@ -58,7 +58,7 @@ function CourseCard({
           )}
         </div>
 
-        <h3 className="text-lg font-semibold leading-snug tracking-tight text-fg mb-2">
+        <h3 className="text-lg font-semibold leading-snug tracking-tight text-fg group-hover:text-accent transition-colors mb-2">
           {course.title}
         </h3>
 
@@ -88,14 +88,10 @@ function CourseCard({
 
       <div className="pt-1">
         {isLive ? (
-          <a
-            href={course.route}
-            onClick={() => onVisit(course.id)}
-            className="btn w-full h-10 justify-between px-3.5 text-sm font-medium hover:border-accent hover:text-accent"
-          >
+          <span className="btn btn-primary w-full h-10 justify-between px-3.5 text-sm font-semibold group-hover:bg-accent-strong group-hover:border-accent-strong">
             <span>Open studio</span>
-            <ArrowRight size={15} />
-          </a>
+            <ArrowRight size={15} className="group-hover:translate-x-0.5 transition-transform" />
+          </span>
         ) : (
           <button
             disabled
@@ -106,6 +102,24 @@ function CourseCard({
           </button>
         )}
       </div>
+    </>
+  )
+
+  if (isLive) {
+    return (
+      <a
+        href={course.route}
+        onClick={() => onVisit(course.id)}
+        className="card group flex flex-col justify-between p-5 transition-colors duration-150 hover:border-accent/60 cursor-pointer"
+      >
+        {content}
+      </a>
+    )
+  }
+
+  return (
+    <div className="card flex flex-col justify-between p-5 transition-colors duration-150">
+      {content}
     </div>
   )
 }
