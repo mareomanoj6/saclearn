@@ -4,7 +4,7 @@ export const LINKS = {
   sacWebsite: 'https://sac.ksucet.in/',
   youtube: 'https://www.youtube.com/@STUDENTASSISTCELLCET',
   email: 'ksucetsac2024@gmail.com',
-  whatsapp: 'https://wa.me/919207920722',
+  whatsapp: 'https://chat.whatsapp.com/E1HguWP0XDaHTlHG43miYR?s=sw&p=a&ilr=0',
   suggestWhatsapp: 'https://wa.me/917306641617',
 }
 
