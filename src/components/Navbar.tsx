@@ -145,9 +145,9 @@ export function Navbar({ section }: { section: string }) {
                     transition={{ duration: 0.16, ease: [0.22, 1, 0.36, 1] }}
                     className="absolute left-1/2 -translate-x-1/2 lg:left-0 lg:translate-x-0 top-full mt-2 w-[min(640px,calc(100vw-2rem))] max-h-[75vh] overflow-y-auto p-3.5 rounded-2xl border border-line bg-[var(--toolbar-bg)] backdrop-blur-2xl shadow-2xl z-50 scrollbar-thin"
                   >
-                    <div className="flex items-center justify-between px-2 pb-2 mb-2 border-b border-line/70">
-                      <span className="text-[11px] font-semibold tracking-wider uppercase text-subtle">
-                        Live Interactive Studios ({liveCourses.length})
+                    <div className="flex items-center justify-between px-2 pb-2 mb-2 border-b border-line">
+                      <span className="text-xs font-medium text-subtle">
+                        Live studios ({liveCourses.length})
                       </span>
                       <button
                         type="button"
@@ -155,10 +155,10 @@ export function Navbar({ section }: { section: string }) {
                           setCoursesOpen(false)
                           setPaletteOpen(true)
                         }}
-                        className="inline-flex items-center gap-1.5 text-[11px] text-subtle hover:text-accent transition-colors cursor-pointer"
+                        className="inline-flex items-center gap-1.5 text-xs text-subtle hover:text-accent transition-colors cursor-pointer"
                       >
                         <Search size={12} />
-                        <span>Quick Jump</span>
+                        <span>Quick jump</span>
                         <kbd className="kbd">⌘K</kbd>
                       </button>
                     </div>
@@ -167,46 +167,35 @@ export function Navbar({ section }: { section: string }) {
                       {groupedLiveCourses.map(group => (
                         <div key={group.semester}>
                           <div className="flex items-center justify-between px-2 mb-1.5">
-                            <span className="text-[11px] font-semibold uppercase tracking-wider text-accent">
+                            <span className="text-xs font-medium text-accent">
                               {group.label}
                             </span>
-                            <span className="text-[11px] text-subtle">
+                            <span className="text-xs text-subtle">
                               {group.courses.length} {group.courses.length === 1 ? 'course' : 'courses'}
                             </span>
                           </div>
-                          <div className="grid grid-cols-1 sm:grid-cols-2 gap-1.5">
-                            {group.courses.map(course => {
-                              const accent = course.accentColor || '#E6B85C'
-                              return (
-                                <a
-                                  key={course.id}
-                                  href={course.route}
-                                  onClick={() => {
-                                    recordCourseVisit(course.id)
-                                    setCoursesOpen(false)
-                                  }}
-                                  className="group flex items-start gap-2.5 p-2.5 rounded-xl border border-transparent hover:border-line hover:bg-surface-2/80 transition-all"
-                                >
-                                  <div
-                                    className="w-8 h-8 rounded-lg grid place-items-center shrink-0 mt-0.5 group-hover:scale-105 transition-transform"
-                                    style={{ backgroundColor: `${accent}1a`, color: accent }}
-                                  >
-                                    <CourseIcon icon={course.icon} size={16} />
+                          <div className="grid grid-cols-1 sm:grid-cols-2 gap-1">
+                            {group.courses.map(course => (
+                              <a
+                                key={course.id}
+                                href={course.route}
+                                onClick={() => {
+                                  recordCourseVisit(course.id)
+                                  setCoursesOpen(false)
+                                }}
+                                className="group flex items-start gap-2.5 p-2.5 rounded-lg border border-transparent hover:border-line hover:bg-surface-2 transition-colors"
+                              >
+                                <CourseIcon icon={course.icon} size={15} className="text-muted shrink-0 mt-0.5" />
+                                <div className="min-w-0 flex-1">
+                                  <div className="font-medium text-[13px] text-fg group-hover:text-accent transition-colors truncate">
+                                    {course.title}
                                   </div>
-                                  <div className="min-w-0 flex-1">
-                                    <div className="flex items-center justify-between gap-1.5">
-                                      <span className="font-semibold text-[13px] text-fg group-hover:text-accent transition-colors truncate">
-                                        {course.title}
-                                      </span>
-                                      <span className="w-1.5 h-1.5 rounded-full bg-good shrink-0" title="Live" />
-                                    </div>
-                                    <div className="text-[11px] text-subtle mt-0.5 font-mono truncate">
-                                      {course.code} · {course.semester}
-                                    </div>
+                                  <div className="text-[11px] text-subtle mt-0.5 font-mono truncate">
+                                    {course.code} · {course.semester}
                                   </div>
-                                </a>
-                              )
-                            })}
+                                </div>
+                              </a>
+                            ))}
                           </div>
                         </div>
                       ))}

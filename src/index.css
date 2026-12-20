@@ -87,38 +87,38 @@
 }
 
 html[data-theme="christmas"].dark {
-  --background-color: #0B1120;
-  --background-gradient: radial-gradient(ellipse 120% 80% at 50% 0%, #162342 0%, #0B1120 55%, #070B16 100%);
-  --card-glass: rgba(17, 23, 42, 0.78);
-  --toolbar-bg: rgba(9, 12, 30, 0.94);
+  --background-color: #0B0E14;
+  --background-gradient: none;
+  --card-glass: #121620;
+  --toolbar-bg: rgba(11, 14, 20, 0.94);
   --primary-color: #E6B85C;
-  --accent-color: #F0C975;
-  --accent-gradient: linear-gradient(135deg, #F0C975 0%, #D49B38 100%);
-  --card-border: rgba(230, 184, 92, 0.25);
+  --accent-color: #E6B85C;
+  --accent-gradient: #E6B85C;
+  --card-border: rgba(255, 255, 255, 0.08);
   --accent-contrast: #090C1E;
 
-  --bg: #0B1120;
-  --surface: #11172a;
-  --surface-2: #162342;
-  --elevated: #0f172a;
-  --line: rgba(230, 184, 92, 0.25);
+  --bg: #0B0E14;
+  --surface: #11151F;
+  --surface-2: #171C28;
+  --elevated: #121620;
+  --line: rgba(255, 255, 255, 0.08);
   --fg: #f8fafc;
-  --muted: #a8b6cc;
-  --subtle: #7f8fa8;
+  --muted: #a1aebf;
+  --subtle: #78859b;
   --accent: #E6B85C;
   --accent-strong: #F0C975;
-  --accent-soft: rgba(230, 184, 92, 0.14);
+  --accent-soft: rgba(230, 184, 92, 0.12);
   --accent-fg: #090C1E;
   --glow: none;
   --good: #22c55e;
-  --good-soft: rgba(34, 197, 94, 0.14);
+  --good-soft: rgba(34, 197, 94, 0.12);
   --warn: #f59e0b;
-  --warn-soft: rgba(245, 158, 11, 0.14);
+  --warn-soft: rgba(245, 158, 11, 0.12);
   --bad: #f87171;
-  --bad-soft: rgba(248, 113, 113, 0.13);
+  --bad-soft: rgba(248, 113, 113, 0.12);
   --violet: #a78bfa;
-  --violet-soft: rgba(167, 139, 250, 0.13);
-  --code-bg: #020617;
+  --violet-soft: rgba(167, 139, 250, 0.12);
+  --code-bg: #07090E;
   --code-fg: #e2e8f0;
   --code-muted: #94a3b8;
   --code-ok: #a5e075;
@@ -127,7 +127,7 @@ html[data-theme="christmas"].dark {
   --code-line: rgba(255, 255, 255, 0.07);
   --tok-kw: #c792ea; --tok-str: #a5e075; --tok-num: #f78c6c; --tok-com: #6b7a99;
   --tok-fn: #82aaff; --tok-bi: #4fd6be; --tok-op: #89ddff;
-  --shadow: 0 8px 30px rgba(4, 8, 20, 0.35);
+  --shadow: none;
   color-scheme: dark;
 }
 
@@ -180,27 +180,23 @@ input:focus-visible, textarea:focus-visible { outline: none; }
 
 @layer components {
   .card {
-    background: var(--card-glass, var(--elevated));
+    background: var(--elevated);
     border: 1px solid var(--card-border, var(--line));
-    border-radius: 16px;
+    border-radius: 12px;
     box-shadow: var(--shadow);
-    backdrop-filter: blur(12px);
-    -webkit-backdrop-filter: blur(12px);
   }
   .card-soft {
-    background: var(--card-glass, var(--surface));
+    background: var(--surface);
     border: 1px solid var(--card-border, var(--line));
-    border-radius: 16px;
-    backdrop-filter: blur(12px);
-    -webkit-backdrop-filter: blur(12px);
+    border-radius: 12px;
   }
-  .btn { display: inline-flex; align-items: center; gap: .45rem; height: 2.25rem; padding: 0 .9rem; border-radius: 10px; font-size: .875rem; font-weight: 500; border: 1px solid var(--line); background: var(--elevated); color: var(--fg); cursor: pointer; white-space: nowrap; user-select: none; transition: background-color 150ms var(--ease), border-color 150ms var(--ease), color 150ms var(--ease), transform 120ms var(--ease); }
+  .btn { display: inline-flex; align-items: center; gap: .45rem; height: 2.25rem; padding: 0 .9rem; border-radius: 8px; font-size: .875rem; font-weight: 500; border: 1px solid var(--line); background: var(--elevated); color: var(--fg); cursor: pointer; white-space: nowrap; user-select: none; transition: background-color 150ms var(--ease), border-color 150ms var(--ease), color 150ms var(--ease), transform 120ms var(--ease); }
   .btn:active:not(:disabled) { transform: scale(0.98); }
-  .btn:hover { border-color: var(--accent); color: var(--accent); }
+  .btn:hover { border-color: var(--subtle); color: var(--fg); background: var(--surface-2); }
   .btn:disabled { opacity: .45; cursor: not-allowed; }
   .btn-primary {
-    background: var(--accent-gradient, var(--accent));
-    border-color: var(--primary-color, var(--accent));
+    background: var(--accent);
+    border-color: var(--accent);
     color: var(--accent-contrast, var(--accent-fg));
     font-weight: 600;
   }
@@ -208,7 +204,6 @@ input:focus-visible, textarea:focus-visible { outline: none; }
     background: var(--accent-strong);
     border-color: var(--accent-strong);
     color: var(--accent-contrast, var(--accent-fg));
-    filter: brightness(1.04);
   }
   .btn-ghost { background: transparent; border-color: transparent; }
   .btn-ghost:hover { background: var(--accent-soft); border-color: transparent; }
