@@ -237,5 +237,33 @@
       "topics": 10,
       "visualizers": 11
     }
+  },
+  {
+    "id": "graphics",
+    "code": "GMEST103 & GCEST103",
+    "title": "Engineering Graphics",
+    "shortLabel": "Graphics",
+    "navSubtitle": "Engineering Graphics - Learn to draw, with visualizations",
+    "semester": "S1 / S2",
+    "scheme": "KTU 2024 Scheme",
+    "credits": 3,
+    "category": "Computer Science & Engineering",
+    "status": "live",
+    "description": "Learn to draw lines, solids, and views for your exams, through examples, problems you can solve, and visualizers that help you understand every view, and constraint that build a question.",
+    "route": "/courses/graphics/",
+    "accentColor": "#e01b24",
+    "icon": "terminal",
+    "tags": [
+      "Graphics",
+      "Lines",
+      "Views",
+      "Solids",
+      "Isometric View"
+    ],
+    "metrics": {
+      "modules": 4,
+      "topics": 20,
+      "visualizers": 200
+    }
   }
 ]

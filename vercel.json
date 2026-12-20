@@ -127,6 +127,16 @@
       "source": "/course/electrical",
       "destination": "/courses/electrical/",
       "permanent": false
+    },
+    {
+      "source": "/courses/graphics",
+      "destination": "/courses/graphics/",
+      "permanent": false
+    },
+    {
+      "source": "/course/graphics",
+      "destination": "/courses/graphics/",
+      "permanent": false
     }
   ],
   "rewrites": [
@@ -493,6 +503,46 @@
     {
       "source": "/course/electrical/(.*)",
       "destination": "https://ksubeewebsite.vercel.app/$1"
+    },
+    {
+      "source": "/courses/graphics/assets/:path*",
+      "destination": "https://sac-learn-graphics.vercel.app/assets/:path*"
+    },
+    {
+      "source": "/courses/graphics/:file(.*\\\\.(?:png|svg|ico|jpg|jpeg|webp|json|wasm|css|js|woff|woff2|ttf))",
+      "destination": "https://sac-learn-graphics.vercel.app/:file"
+    },
+    {
+      "source": "/courses/graphics/",
+      "destination": "https://sac-learn-graphics.vercel.app/"
+    },
+    {
+      "source": "/courses/graphics",
+      "destination": "https://sac-learn-graphics.vercel.app/"
+    },
+    {
+      "source": "/courses/graphics/(.*)",
+      "destination": "https://sac-learn-graphics.vercel.app/$1"
+    },
+    {
+      "source": "/course/graphics/assets/:path*",
+      "destination": "https://sac-learn-graphics.vercel.app/assets/:path*"
+    },
+    {
+      "source": "/course/graphics/:file(.*\\\\.(?:png|svg|ico|jpg|jpeg|webp|json|wasm|css|js|woff|woff2|ttf))",
+      "destination": "https://sac-learn-graphics.vercel.app/:file"
+    },
+    {
+      "source": "/course/graphics/",
+      "destination": "https://sac-learn-graphics.vercel.app/"
+    },
+    {
+      "source": "/course/graphics",
+      "destination": "https://sac-learn-graphics.vercel.app/"
+    },
+    {
+      "source": "/course/graphics/(.*)",
+      "destination": "https://sac-learn-graphics.vercel.app/$1"
     },
     {
       "source": "/(.*)",
