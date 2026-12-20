@@ -224,7 +224,7 @@
     "status": "live",
     "description": "Covers Module 1 (DC Electric Circuits & Magnetic Circuits) and Module 2 (Electromagnetic Induction, AC Fundamentals, AC Circuits & Three-Phase Systems), grounded in your reference chapters with interactive step-by-step benches, full derivations, live playgrounds, and an organised question bank",
     "route": "/courses/electrical/",
-    "accentColor": "#2563eb",
+    "accentColor": "#ffcb13",
     "icon": "circuit-board",
     "tags": [
       "DC Electric Circuits",
